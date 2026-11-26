@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Shopping Store</title>
+    <link 
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+        crossorigin="anonymous"
+    >
+    <style>
+        body {
+            background-color: black;
+            color: white;
+        }
+
+        .image-container {
+            overflow: hidden;
+        }
+
+        .product-img {
+            transition: 0.3s ease;
+        }
+
+        .product-img:hover {
+            transform: scale(1.1);
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            padding: 20px;
+            margin-top: 30px;
+            border-top: 2px solid #444;
+        }
+
+        .logo {
+            width: 120px;
+            height: auto;
+        }
+
+        .card-body {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .btn {
+            margin-top: auto;
+        }
+
+        .card-title {
+            text-align: center;
+            min-height: 60px;            
+        }
+
+        .card-text {
+            min-height: 30px;
+        }        
+
+        .card {
+            overflow: hidden;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="text-center my-4">
+            Online Shopping System
+        </h1>
+        <div class="row g-4">
+            <div class="col-md-4">                
+                <div class="card h-100">
+
+                    <img
+                        src="https://png.pngtree.com/png-vector/20250522/ourmid/pngtree-modern-laptop-computer-with-screen-open-technology-digital-device-png-image_16345445.png"
+                        alt="Laptop"
+                        class="card-img-top img-fluid product-img"
+                    >
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Gaming Laptop
+                        </h5>
+
+                        <p class="card-text">
+                            Price: R15 999
+                        </p>
+
+                        <button class="btn btn-primary">
+                            Buy
+                        </button>
+
+                    </div>
+
+                </div>                
+            </div>
+
+            <div class="col-md-4">                
+                <div class="card h-100">
+
+                    <img
+                        src="https://png.pngtree.com/png-clipart/20240721/original/pngtree-smartphone-with-touch-screen-and-abstract-colorful-background-wallpaper-frameless-mobile-png-image_15603735.png"
+                        alt="Smartphone"
+                        class="card-img-top img-fluid product-img"
+                    >
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Smartphone
+                        </h5>
+
+                        <p class="card-text">
+                            Price: R9 999
+                        </p>
+
+                        <button class="btn btn-primary">
+                            Buy
+                        </button>
+
+                    </div>
+
+                </div>                
+            </div>
+
+            <div class="col-md-4">                
+                <div class="card h-100">
+
+                    <img
+                        src="https://png.pngtree.com/png-vector/20240315/ourmid/pngtree-sony-headphones-on-transparent-generated-ai-png-image_11941249.png"
+                        alt="Headphones"
+                        class="card-img-top img-fluid product-img"
+                    >
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Headphones
+                        </h5>
+
+                        <p class="card-text">
+                            Price: R1 299
+                        </p>
+
+                        <button class="btn btn-primary">
+                            Buy
+                        </button>
+
+                    </div>
+
+                </div>                
+            </div>
+
+            <div class="col-md-4">                
+                <div class="card h-100">
+
+                    <img
+                        src="https://png.pngtree.com/png-vector/20240309/ourmid/pngtree-the-smartwatch-banner-png-image_11919210.png"
+                        alt="smart watch"
+                        class="card-img-top img-fluid product-img"
+                    >
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Smart watch
+                        </h5>
+
+                        <p class="card-text">
+                            Price: R2 499
+                        </p>
+
+                        <button class="btn btn-primary">
+                            Buy
+                        </button>
+
+                    </div>
+
+                </div>                
+            </div>
+
+            <div class="col-md-4">                
+                <div class="card h-100">
+
+                    <img
+                        src="https://png.pngtree.com/png-vector/20221001/ourmid/pngtree-rgb-keyboard-design-free-vector-download-png-image_6239894.png"
+                        alt="Keyboard"
+                        class="card-img-top img-fluid product-img"
+                    >
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Keyboard
+                        </h5>
+
+                        <p class="card-text">
+                            Price: R799
+                        </p>
+
+                        <button class="btn btn-primary">
+                            Buy
+                        </button>
+
+                    </div>
+
+                </div>                
+            </div>
+
+            <div class="col-md-4">                
+                <div class="card h-100">
+
+                    <img
+                        src="https://png.pngtree.com/png-vector/20240907/ourmid/pngtree-a-stylest-gaming-mouse-vector-png-image_13785574.png"
+                        alt="Mouse"
+                        class="card-img-top img-fluid product-img"
+                    >
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Mouse
+                        </h5>
+
+                        <p class="card-text">
+                            Price: R499
+                        </p>
+
+                        <button class="btn btn-primary">
+                            Buy
+                        </button>
+
+                    </div>
+
+                </div>                
+            </div>
+
+            <div class="col-md-4">                
+                <div class="card h-100">
+
+                    <img
+                        src="https://png.pngtree.com/png-vector/20231018/ourmid/pngtree-curve-screen-gaming-monitor-device-png-image_10206079.png"
+                        alt="Monitor"
+                        class="card-img-top img-fluid product-img"
+                    >
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Monitor
+                        </h5>
+
+                        <p class="card-text">
+                            Price: R3 999
+                        </p>
+
+                        <button class="btn btn-primary">
+                            Buy
+                        </button>
+
+                    </div>
+
+                </div>                
+            </div>
+
+            <div class="col-md-4">                
+                <div class="card h-100">
+
+                    <img
+                        src="https://png.pngtree.com/png-vector/20240124/ourmid/pngtree-3d-illustration-tablet-controller-in-smart-home-set-png-image_11474924.png"
+                        alt="Tablet"
+                        class="card-img-top img-fluid product-img"
+                    >
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Tablet
+                        </h5>
+
+                        <p class="card-text">
+                            Price: R5 999
+                        </p>
+
+                        <button class="btn btn-primary">
+                            Buy
+                        </button>
+
+                    </div>
+
+                </div>                
+            </div>
+
+            <div class="col-md-4">                
+                <div class="card h-100">
+
+                    <img
+                        src="https://png.pngtree.com/png-vector/20260525/ourmid/pngtree-modern-rgb-desktop-speakers-isolated-transparent-background-png-image_19370527.webp"
+                        alt="Speakers"
+                        class="card-img-top img-fluid product-img"
+                    >
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Speakers
+                        </h5>
+
+                        <p class="card-text">
+                            Price: R1 499
+                        </p>
+
+                        <button class="btn btn-primary">
+                            Buy
+                        </button>
+
+                    </div>
+
+                </div>                
+            </div>
+
+            <div class="col-md-4">                
+                <div class="card h-100">
+
+                    <img
+                        src="https://png.pngtree.com/png-vector/20260802/ourmid/pngtree-grey-webcam-device-png-image_19846437.webp"
+                        alt="Webcam"
+                        class="card-img-top img-fluid product-img"
+                    >
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Webcam
+                        </h5>
+
+                        <p class="card-text">
+                            Price: R999
+                        </p>
+
+                        <button class="btn btn-primary">
+                            Buy
+                        </button>
+
+                    </div>
+
+                </div>                
+            </div>
+        </div>
+    </div> <!-- Close main .container -->
+    <footer>    
+        <h2 class="text-center my-4">
+            Client Contact Information
+        </h2>
+
+        <div class="row align-items-center">
+
+            <div class="col-md-2">
+                <img
+                    src="https://png.pngtree.com/png-vector/20230516/ourmid/pngtree-chicken-company-logo-vector-template-design-illustration-png-image_7098895.png"
+                    alt="Chicken company logo"
+                    class="logo img-fluid"
+                >
+            </div>
+
+            <div class="col-md-10">
+
+                <form class="row g-2" onsubmit="showMessage(event)">
+
+                    <div class="col-md">
+                        <label for="name" class="visually-hidden">Name</label>
+                        <input 
+                            type="text"
+                            class="form-control"
+                            id="name"
+                            placeholder="Name"
+                        >
+                    </div>
+
+                    <div class="col-md">
+                        <label for="email" class="visually-hidden">Email</label>
+                        <input 
+                            type="email"
+                            class="form-control"
+                            id="email"
+                            placeholder="Email"
+                        >
+                    </div>
+
+                    <div class="col-md">
+                        <label for="phone" class="visually-hidden">Phone Number</label>
+                        <input 
+                            type="tel"
+                            class="form-control"
+                            id="phone"
+                            placeholder="Phone Number"
+                        >
+                    </div>
+
+                    <div class="col-auto">
+                        <button
+                            type="submit"
+                            class="btn btn-success"
+                        >
+                            Submit
+                        </button>
+                    </div>
+
+                </form>
+
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        function showMessage(event) {
+            event.preventDefault();
+
+            alert("Thank you! Your information has been submitted.");
+        }
+    </script>
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY31HB60NNkmXc5s9fDVZLESaAA55NDz0xhy9GkcIds1K1eN7N6jIeHz"
+        crossorigin="anonymous">
+    </script>
+</body>
+</html>
